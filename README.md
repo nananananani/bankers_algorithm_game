@@ -1,6 +1,6 @@
 # Banker's Algorithm: The Game ˙✧˖°🎮 ⋆｡˚
 ##### This is a mini python-based interactive game built for our OS Interactive Learning Project to illustrate the Banker's Scheduling algorithm in Operating systems.
-﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 ## Working ⋆✴︎˚｡⋆
 * The game simulates a banking system where multiple customers (processes) request and release resources (balls).
 Your goal is to approve or deny requests such that the system never enters a deadlock state!
